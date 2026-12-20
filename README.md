@@ -1,17 +1,14 @@
-![Header](https://vercel.app)
+### Hi there, I'm Gowtham 👋
 
-### 👋 hi there , i am Gowtham.s
-I am a **2nd-Year B.E. CSE (Cybersecurity)** student focused on **Cloud Security, Threat Intelligence, and Security Automation**. I build practical Python tools that detect threats and secure cloud infrastructure.
+I am a **2nd-Year B.E. CSE (Cybersecurity)** student focused on **Cloud Security, Threat Intelligence, and Security Automation**. I enjoy building practical Python tools that detect threats and secure cloud infrastructure.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://skillicons.dev" />
-</p>
-
+- **Languages:** Python, Bash, SQL
+- **Cloud & OS:** AWS (IAM, S3, EC2, VPC), Linux
 - **Security & Networking:** Threat Detection, Network Forensics, OSINT, HTTP/IP Analysis
-- **Cloud & Data:** AWS (`IAM`, `S3`, `EC2`, `VPC`, `boto3`), JSON, YAML, REST APIs
+- **Data & Formats:** JSON, YAML, REST APIs
 
 ---
 
@@ -21,19 +18,12 @@ I am a **2nd-Year B.E. CSE (Cybersecurity)** student focused on **Cloud Security
 
 ---
 
-### 📊 GitHub Streak
-<p align="left">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</p>
+### 🌱 Currently Learning
+- Deepening my **AWS Cloud Security** skills using `boto3` and automated IAM policy auditing.
+- Building hands-on cloud defense and log-analysis labs.
 
 ---
 
 ### 📫 Connect With Me
-<p align="left">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:vijiviji24269@gmail.com">
-    <img src="https://shields.io" />
-  </a>
-</p>
+- **LinkedIn:** [linkedin.com](https://linkedin.com/in/gowtham-s-80055740a)
+- **Email:** vijiviji24269@gmail.com
