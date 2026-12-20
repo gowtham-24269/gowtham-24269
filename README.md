@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hi there, I'm Gowtham 👋
 
-<!--
-**gowtham-24269/gowtham-24269** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **2nd-Year B.E. CSE (Cybersecurity)** student focused on **Cloud Security, Threat Intelligence, and Security Automation**.
+I enjoy building practical Python tools that detect threats and secure cloud infrastructure.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, Bash, SQL
+- **Cloud & OS:** AWS (IAM, S3, EC2, VPC), Linux
+- **Security & Networking:** Threat Detection, Network Forensics, OSINT, HTTP/IP Analysis
+- **Data & Formats:** JSON, YAML, REST APIs
+
+---
+
+### 🚀 Featured Projects
+- **[AI-Email-Threat-Platform](https://github.com)** — AI-powered email threat detection, geolocation, and forensic intelligence platform built with Python.
+- **[AI-Hydro-Leak-Detection](https://github.com)** — Machine learning system designed to detect and monitor pipeline leaks.
+
+---
+
+### 🌱 Currently Learning
+- Deepening my **AWS Cloud Security** skills using `boto3` and automated IAM policy auditing.
+- Building hands-on cloud defense and log-analysis labs.
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com](www.linkedin.com/in/gowtham-s-80055740a/)
+- **Email:** vijiviji24269@gmail.com
